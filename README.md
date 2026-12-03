@@ -107,47 +107,47 @@ Sunday                   1369 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-JavaScript               10 hrs 42 mins      █████████░░░░░░░░░░░░░░░░   36.59 % 
-TypeScript               9 hrs 46 mins       ████████░░░░░░░░░░░░░░░░░   33.41 % 
-Markdown                 4 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.16 % 
-Bash                     1 hr 24 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
-Other                    57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+JavaScript               9 hrs 15 mins       ██████████░░░░░░░░░░░░░░░   39.62 % 
+TypeScript               7 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   33.95 % 
+Markdown                 2 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.21 % 
+Bash                     1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
+JSON                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
 
 🔥 Editors: 
-Codex Vscode             24 hrs 25 mins      █████████████████████░░░░   83.43 % 
-VS Code                  4 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
-Claude Code              28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
+Codex Vscode             19 hrs 4 mins       ████████████████████░░░░░   81.73 % 
+VS Code                  4 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.79 % 
+Claude Code              6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
 
 💻 Operating System: 
-Windows                  27 hrs 35 mins      ████████████████████████░   94.29 % 
-Mac                      1 hr 40 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+Windows                  21 hrs 40 mins      ███████████████████████░░   92.85 % 
+Mac                      1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 55 mins (98.83%)
+⏱ AI Coding Time: 23 hrs 6 mins (99.0%)
 
-✍️ 44,002 lines written by AI, 72 lines written by hand (99.84% AI-written)
+✍️ 29,372 lines written by AI, 62 lines written by hand (99.79% AI-written)
 
-🔤 30,927,779 Input Tokens, 7,191,404 Output Tokens
+🔤 24,258,753 Input Tokens, 5,416,778 Output Tokens
 
-💵 $1447.42 Estimated AI Cost This Week
+💵 $1114.78 Estimated AI Cost This Week
 
-🧠 53 AI Sessions, 37 AI Prompts
+🧠 29 AI Sessions, 10 AI Prompts
 
-GPT                      44,277 lines        █████████████████████████   99.97 % 
-Codex-Vscode             13 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+GPT                      29,569 lines        █████████████████████████   99.96 % 
+Codex-Vscode             13 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.84% of written lines came from AI
-📄 Detailed Prompter — average 664 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0.16% of changed lines were hand-edited
+🤖 AI-Driven — 99.79% of written lines came from AI
+📄 Detailed Prompter — average 915 characters per prompt
+🎯 One-Shot Prompter — average 0 prompts per session
+🚀 High AI Trust — 0.21% of changed lines were hand-edited
 ```
 
 
- Last Updated on 02/12/2026 19:36:52 UTC
+ Last Updated on 03/12/2026 23:12:01 UTC
 <!--END_SECTION:waka-->
 
 </td></tr>

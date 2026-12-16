@@ -83,21 +83,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2222 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.13 % 
-🌆 Daytime                4224 commits        ████████░░░░░░░░░░░░░░░░░   32.56 % 
-🌃 Evening                6251 commits        ████████████░░░░░░░░░░░░░   48.18 % 
-🌙 Night                  277 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
+🌞 Morning                2211 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.12 % 
+🌆 Daytime                4201 commits        ████████░░░░░░░░░░░░░░░░░   32.53 % 
+🌃 Evening                6230 commits        ████████████░░░░░░░░░░░░░   48.25 % 
+🌙 Night                  271 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   1371 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
-Tuesday                  1475 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.37 % 
-Wednesday                1711 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.19 % 
-Thursday                 2917 commits        ██████░░░░░░░░░░░░░░░░░░░   22.48 % 
-Friday                   2301 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.74 % 
-Saturday                 1806 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
-Sunday                   1393 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
+Monday                   1351 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.46 % 
+Tuesday                  1462 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
+Wednesday                1711 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.25 % 
+Thursday                 2916 commits        ██████░░░░░░░░░░░░░░░░░░░   22.58 % 
+Friday                   2297 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.79 % 
+Saturday                 1788 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
+Sunday                   1388 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
 ```
 
 
@@ -107,51 +107,49 @@ Sunday                   1393 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Swift                    4 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   24.19 % 
-Other                    4 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   21.22 % 
-Markdown                 4 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
-Go                       2 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.37 % 
-HTML                     54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+Swift                    4 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   24.66 % 
+Markdown                 4 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   20.99 % 
+Other                    3 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   19.20 % 
+Go                       2 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
+HTML                     54 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
 
 🔥 Editors: 
-Codex Vscode             13 hrs 9 mins       █████████████████░░░░░░░░   66.54 % 
-VS Code                  4 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   23.62 % 
-Cursor                   1 hr 30 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.60 % 
-Antigravity Desktop      26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
+Codex Vscode             13 hrs 7 mins       █████████████████░░░░░░░░   67.69 % 
+VS Code                  4 hrs 45 mins       ██████░░░░░░░░░░░░░░░░░░░   24.56 % 
+Cursor                   1 hr 30 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
 Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Mac                      16 hrs 2 mins       ████████████████████░░░░░   81.17 % 
-Windows                  3 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   18.83 % 
+Mac                      16 hrs 1 min        █████████████████████░░░░   82.60 % 
+Windows                  3 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.40 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 5 mins (86.49%)
+⏱ AI Coding Time: 16 hrs 37 mins (85.74%)
 
 ✍️ 2,550 lines written by AI, 290 lines written by hand (89.79% AI-written)
 
-🔤 7,764,454 Input Tokens, 1,562,942 Output Tokens
+🔤 7,264,061 Input Tokens, 1,405,597 Output Tokens
 
-💵 $379.01 Estimated AI Cost This Week
+💵 $375.19 Estimated AI Cost This Week
 
-🧠 36 AI Sessions, 101 AI Prompts
+🧠 33 AI Sessions, 97 AI Prompts
 
 GPT                      2,573 lines         █████████████████████████   98.39 % 
 Grok                     42 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 89.79% of written lines came from AI
-📝 Concise Prompter — average 197 characters per prompt
+📝 Concise Prompter — average 204 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 10.9% of changed lines were hand-edited
 ```
 
 
- Last Updated on 15/12/2026 17:57:49 UTC
+ Last Updated on 16/12/2026 10:52:09 UTC
 <!--END_SECTION:waka-->
 
 </td></tr>

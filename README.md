@@ -85,19 +85,19 @@
 ```text
 🌞 Morning                2261 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
 🌆 Daytime                4265 commits        ████████░░░░░░░░░░░░░░░░░   32.48 % 
-🌃 Evening                6321 commits        ████████████░░░░░░░░░░░░░   48.14 % 
+🌃 Evening                6323 commits        ████████████░░░░░░░░░░░░░   48.15 % 
 🌙 Night                  284 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   1389 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.58 % 
-Tuesday                  1482 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.29 % 
+Monday                   1391 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.59 % 
+Tuesday                  1482 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.28 % 
 Wednesday                1731 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.18 % 
-Thursday                 2970 commits        ██████░░░░░░░░░░░░░░░░░░░   22.62 % 
+Thursday                 2970 commits        ██████░░░░░░░░░░░░░░░░░░░   22.61 % 
 Friday                   2315 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.63 % 
 Saturday                 1825 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.90 % 
-Sunday                   1419 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
+Sunday                   1419 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
 ```
 
 
@@ -107,48 +107,47 @@ Sunday                   1419 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Markdown                 2 hrs 42 mins       ███████░░░░░░░░░░░░░░░░░░   26.60 % 
-Go                       2 hrs 29 mins       ██████░░░░░░░░░░░░░░░░░░░   24.52 % 
-Other                    2 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   21.54 % 
-Swift                    1 hr 45 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
-TypeScript               19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.16 % 
+Go                       1 hr 50 mins        ██████░░░░░░░░░░░░░░░░░░░   25.83 % 
+Swift                    1 hr 29 mins        █████░░░░░░░░░░░░░░░░░░░░   21.01 % 
+Other                    1 hr 19 mins        █████░░░░░░░░░░░░░░░░░░░░   18.69 % 
+Markdown                 1 hr 13 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
+Python                   19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
 
 🔥 Editors: 
-Codex Vscode             7 hrs 6 mins        █████████████████░░░░░░░░   69.99 % 
-VS Code                  2 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   21.40 % 
-Antigravity Desktop      52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
+Codex Vscode             4 hrs 9 mins        ███████████████░░░░░░░░░░   58.39 % 
+VS Code                  2 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   29.35 % 
+Antigravity Desktop      52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.26 % 
 
 💻 Operating System: 
-Mac                      9 hrs 3 mins        ██████████████████████░░░   89.27 % 
-Windows                  1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.73 % 
+Mac                      5 hrs 42 mins       ████████████████████░░░░░   80.16 % 
+Windows                  1 hr 24 mins        █████░░░░░░░░░░░░░░░░░░░░   19.84 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 54 mins (97.66%)
+⏱ AI Coding Time: 6 hrs 37 mins (92.26%)
 
-✍️ 752 lines written by AI, 38 lines written by hand (95.19% AI-written)
+✍️ 717 lines written by AI, 3 lines written by hand (99.58% AI-written)
 
-🔤 3,091,046 Input Tokens, 599,334 Output Tokens
+🔤 1,662,793 Input Tokens, 342,556 Output Tokens
 
-💵 $171.80 Estimated AI Cost This Week
+💵 $88.51 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 59 AI Prompts
+🧠 9 AI Sessions, 39 AI Prompts
 
-GPT                      817 lines           █████████████████████████   100.00 % 
-Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      782 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 95.19% of written lines came from AI
-📝 Concise Prompter — average 190 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 7.16% of changed lines were hand-edited
+🤖 AI-Driven — 99.58% of written lines came from AI
+📝 Concise Prompter — average 193 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0.51% of changed lines were hand-edited
 ```
 
 
- Last Updated on 21/12/2026 03:32:33 UTC
+ Last Updated on 22/12/2026 05:08:25 UTC
 <!--END_SECTION:waka-->
 
 </td></tr>
